@@ -22,7 +22,7 @@
   <summary> 📅 매일 일정 </summary>		  
   <div markdown="1">		  
     <ul>	
-<li><a href=''>1주차 일정</a></li>	    
+<li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/1-%EC%A3%BC%EC%B0%A8-%EC%9D%BC%EC%A0%95'>1주차 일정</a></li>	    
    </ul>
   </div>		
 </details>		
