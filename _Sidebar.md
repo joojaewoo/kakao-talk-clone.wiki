@@ -10,9 +10,10 @@
 - [API 명세서]()	
 
 
- ### ⚾ 팀 규칙
+ ### ⚾ 규칙
 - [커밋 컨벤션]()	
-- [코딩 컨벤션]()	
+- [코딩 컨벤션]()
+- [브랜치 전략]()	
 <details>		
 
 
@@ -20,8 +21,9 @@
  <details>	
   <summary> 📅 매일 일정 </summary>		  
   <div markdown="1">		  
-    <ul>		    
-
+    <ul>	
+<li><a href=''>1주차 일정</a></li>	    
+   </ul>
   </div>		
 </details>		
 
@@ -29,7 +31,7 @@
   <summary> 📋 일일 회고 </summary>		
   <div markdown="1">		
     <ul>		
-
+<li><a href=''>1주차 회고</a></li>
     </ul>		
   </div>		
 </details>		
