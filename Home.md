@@ -10,18 +10,20 @@
 - [API 명세서]()	
 
 
- ### ⚾ 팀 규칙
+ ### ⚾ 규칙
 - [커밋 컨벤션]()	
-- [코딩 컨벤션]()	
-<details>		
+- [코딩 컨벤션]()
+- [브랜치 전략]()	
+	
 
 
 
  <details>	
   <summary> 📅 매일 일정 </summary>		  
   <div markdown="1">		  
-    <ul>		    
-
+    <ul>	
+<li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/1-%EC%A3%BC%EC%B0%A8-%EC%9D%BC%EC%A0%95'>1주차 일정</a></li>	    
+   </ul>
   </div>		
 </details>		
 
@@ -29,23 +31,24 @@
   <summary> 📋 일일 회고 </summary>		
   <div markdown="1">		
     <ul>		
-
+<li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0'>1주차 회고</a></li>
     </ul>		
   </div>		
 </details>		
 		
-		
+
+ <details>		
   <summary> 🤩 기술 세미나 </summary>	
   <div markdown="1">		
     <ul>		
     </ul>		   
   </div>		 
-</details>	
+</details>
+	
 <details>
   <summary> 😵 트러플 슈팅 기록 </summary>		
   <div markdown="1">
     <ul>		 
-
     </ul>	
   </div>	
 </details>
