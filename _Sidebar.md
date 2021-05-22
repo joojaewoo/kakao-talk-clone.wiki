@@ -31,7 +31,7 @@
   <summary> 📋 일일 회고 </summary>		
   <div markdown="1">		
     <ul>		
-<li><a href=''>1주차 회고</a></li>
+<li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0'>1주차 회고</a></li>
     </ul>		
   </div>		
 </details>		
@@ -49,7 +49,6 @@
   <summary> 😵 트러플 슈팅 기록 </summary>		
   <div markdown="1">
     <ul>		 
-
     </ul>	
   </div>	
 </details>
