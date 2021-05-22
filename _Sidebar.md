@@ -36,13 +36,15 @@
   </div>		
 </details>		
 		
-		
+
+ <details>		
   <summary> 🤩 기술 세미나 </summary>	
   <div markdown="1">		
     <ul>		
     </ul>		   
   </div>		 
-</details>	
+</details>
+	
 <details>
   <summary> 😵 트러플 슈팅 기록 </summary>		
   <div markdown="1">
