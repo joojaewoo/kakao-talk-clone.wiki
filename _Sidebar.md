@@ -23,6 +23,7 @@
   <div markdown="1">		  
     <ul>	
 <li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/1-%EC%A3%BC%EC%B0%A8-%EC%9D%BC%EC%A0%95'>1주차 일정</a></li>	    
+<li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/2-%EC%A3%BC%EC%B0%A8-%EC%9D%BC%EC%A0%95'>2주차 일정</a></li>	
    </ul>
   </div>		
 </details>		
@@ -32,6 +33,7 @@
   <div markdown="1">		
     <ul>		
 <li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0'>1주차 회고</a></li>
+<li><a href='https://github.com/joojaewoo/kakao-talk-clone/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0'>2주차 회고</a></li>
     </ul>		
   </div>		
 </details>		
